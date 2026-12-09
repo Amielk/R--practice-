@@ -26,13 +26,14 @@ variables have missing data).
 ## Task 2 — Measures of central tendency
 For `sleep_hours` and `study_hours_week`:
 1. Calculate the **mean** and the **median**.
-2. For `study_hours_week`, the mean and median differ more than you might
-   expect. Find the observation causing this (hint: `max()`, `which.max()`, or
-   `sort()`).
-3. Recalculate the mean of `study_hours_week` **without** that observation.
+2. `study_hours_week` contains one value that is far higher than all the
+   others. Find it (hint: `max()`, `which.max()`, or `sort()`). Is it a
+   believable number of study hours per week?
+3. Recalculate the mean **and** the median of `study_hours_week` **without**
+   that observation. Which of the two changed more?
 
-**Write:** Why are the mean and median different for study hours? Which measure
-would you report for this variable, and why?
+**Write:** What does this show about how the mean and the median react to an
+extreme value? Which measure would you report for this variable, and why?
 
 ---
 
